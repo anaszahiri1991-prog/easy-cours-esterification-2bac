@@ -1,0 +1,6 @@
+{
+  "name": "Simulateur d'Estérification et Hydrolyse",
+  "description": "Une simulation interactive des réactions réversibles d'estérification et d'hydrolyse entre acides carboxyliques et alcools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
