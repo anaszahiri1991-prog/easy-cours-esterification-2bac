@@ -5,7 +5,7 @@
 
 import { useState, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { FlaskConical, Beaker, ArrowRight, ArrowLeft, RefreshCw, Info, Settings2, Activity } from 'lucide-react';
+import { FlaskConical, Beaker, ArrowRight, ArrowLeft, RefreshCw, Info, Settings2, Activity, Droplets } from 'lucide-react';
 import { ACIDS, ALCOHOLS } from './constants';
 import { MoleculeRenderer } from './components/MoleculeRenderer';
 import { createEster, WATER } from './utils';
@@ -56,7 +56,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-bg-dark text-slate-200 font-sans flex flex-col overflow-hidden">
       {/* Top Nav */}
-      <nav className="border-b border-white/10 px-8 py-4 flex justify-between items-center bg-black/40 backdrop-blur-md z-50">
+      <nav className="border-b border-white/10 px-3 sm:px-8 py-4 flex flex-wrap gap-3 justify-between items-center bg-black/40 backdrop-blur-md z-50">
         <div className="flex items-center space-x-4">
           <div className="w-8 h-8 rounded-full border border-amber-500/50 flex items-center justify-center text-amber-500 font-serif italic">
             C
@@ -65,7 +65,7 @@ export default function App() {
             Simulateur de Cinétique Chimique v2.4
           </span>
         </div>
-        <div className="hidden md:flex space-x-6 items-center">
+        <div className="flex flex-wrap gap-3 items-center">
           <div className="flex bg-white/5 rounded-full border border-white/10 p-1">
             <button
               onClick={() => { setMode('esterification'); handleReset(); }}
